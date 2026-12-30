@@ -1,0 +1,6 @@
+{
+  "name": "Lakshya Deck — 500 Exam Revision Cards",
+  "description": "Mobile-friendly 500-card revision deck with short notes, important questions, and an animated reading progress bar for WBCS, Rail, Bank, WBP Police, Kolkata Police, PSC Clerkship, and SSC aspirants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
